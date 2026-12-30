@@ -1,4 +1,4 @@
-# DesktopHub v3.1.3
+# DesktopHub v3.1.4
 
 **Ultra-Lightweight, Zero-Idle-GPU Console-Style Desktop Hub & Shell Experience for Windows & Linux**
 
@@ -6,7 +6,7 @@
 [![Platforms](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux-0ea5e9?style=for-the-badge)](https://github.com/achomi7o7noreply-psplay/DesktopHub/releases/latest)
 [![Languages](https://img.shields.io/badge/Languages-10%20%28incl.%20Arabic%20RTL%29-10b981?style=for-the-badge)](#global-10-language-support)
 
-> **[Download Latest Release (v3.1.3)](https://github.com/achomi7o7noreply-psplay/DesktopHub/releases/latest)** · **[العربية — الدليل بالعربية](#-دليل-المستخدم-بالعربية-arabic-guide)**
+> **[Download Latest Release (v3.1.4)](https://github.com/achomi7o7noreply-psplay/DesktopHub/releases/latest)** · **[العربية — الدليل بالعربية](#-دليل-المستخدم-بالعربية-arabic-guide)**
 
 ---
 
@@ -18,7 +18,7 @@
   Instant zero-lag switching across all open windows (`Hub`, `Floating Pill`, `Quick Drawer`) with automatic OS language detection on first run:
   `English` · `العربية (RTL)` · `Türkçe` · `Español` · `Français` · `Deutsch` · `Русский` · `Português` · `简体中文` · `日本語`
 - **Full Shell Mode (100% Safe) + Customizable Dock**
-  Transform your desktop into an edge-to-edge fullscreen Hub that safely hides the native desktop icons and taskbar while active — protected by a native Rust crash/exit/shutdown restoration guard that always restores your OS shell automatically. Includes a built-in customizable Dock (**Bottom / Left / Top**, **Auto-Hide**, pinned apps, live running-window switcher with minimize/close controls, and quick volume/media controls) plus an **In-Game / In-App Quick Overlay Drawer**.
+  Transform your desktop into an edge-to-edge fullscreen Hub that safely hides the native taskbar (and optionally desktop icons) while active — protected by a **Zero-RAM external Rust Watchdog** that immediately restores your OS shell even after a forced Task Manager kill, plus a **100% clean uninstaller** that leaves zero files or caches behind. Includes a built-in customizable Dock (**Bottom / Left / Top**, **Auto-Hide**, pinned apps, live running-window switcher with minimize/close controls, and quick volume/media controls) plus a deadlock-free **In-Game / In-App Quick Overlay Drawer**.
 - **Live System Monitor & Task Manager**
   Monitor real-time **CPU** (total & per-core load, clock, temp, power, voltage), **GPU** (utilization, core/memory clocks, temp, power, voltage, dedicated **VRAM**), **RAM** (`%`, `MB`, `GB`), running processes with safe End Task protection, and DesktopHub's own live CPU/RAM/VRAM self-footprint.
 - **True Zero-GPU Mode for Weak PCs & 0.0% Hidden GPU**
@@ -59,8 +59,8 @@
 Download the latest compiled release directly from **[GitHub Releases](https://github.com/achomi7o7noreply-psplay/DesktopHub/releases/latest)**:
 
 ### Windows (x64 — Windows 10 / 11)
-1. **Standard Installer (Recommended):** Download and run **`DesktopHub_3.1.3_x64-setup.exe`**. It installs DesktopHub cleanly for your user account, creates Start Menu / Desktop shortcuts, and automatically ensures Microsoft Edge WebView2 Runtime is available.
-2. **Portable Edition:** Download **`DesktopHub_3.1.3_x64-portable.exe`** and run it from any folder (no installation required; you can create a Desktop shortcut anytime inside *Settings → Backup/Info*).
+1. **Standard Installer (Recommended):** Download and run **`DesktopHub_3.1.4_x64-setup.exe`**. It installs DesktopHub cleanly for your user account, creates Start Menu / Desktop shortcuts, and automatically ensures Microsoft Edge WebView2 Runtime is available.
+2. **Portable Edition:** Download **`DesktopHub_3.1.4_x64-portable.exe`** and run it from any folder (no installation required; you can create a Desktop shortcut anytime inside *Settings → Backup/Info*).
 
 ### Linux (x64)
 1. **AppImage (Universal):** Download the `.AppImage` from Releases, make it executable (`chmod +x DesktopHub_*.AppImage`), and launch it.
@@ -72,7 +72,7 @@ Download the latest compiled release directly from **[GitHub Releases](https://g
 
 ## دليل المستخدم بالعربية (Arabic Guide)
 
-**تطبيق DesktopHub v3.1.3 — واجهة سطح مكتب ذكية خفيفة جداً بأسلوب الكونسول (PS5) مع استهلاك 0.0% للكرت الرسومي في الخلفية لنظامي ويندوز ولينكس.**
+**تطبيق DesktopHub v3.1.4 — واجهة سطح مكتب ذكية خفيفة جداً بأسلوب الكونسول (PS5) مع استهلاك 0.0% للكرت الرسومي في الخلفية لنظامي ويندوز ولينكس.**
 
 ### أبرز المميزات
 
@@ -101,8 +101,8 @@ Download the latest compiled release directly from **[GitHub Releases](https://g
 
 قم بتنزيل أحدث إصدار جاهز من صفحة **[الإصدارات (Releases)](https://github.com/achomi7o7noreply-psplay/DesktopHub/releases/latest)**:
 
-- **ويندوز (المثبّت القياسي — موصى به):** نزّل وشغّل `DesktopHub_3.1.3_x64-setup.exe`.
-- **ويندوز (النسخة المحمولة بدون تثبيت):** نزّل وشغّل `DesktopHub_3.1.3_x64-portable.exe` مباشرة.
+- **ويندوز (المثبّت القياسي — موصى به):** نزّل وشغّل `DesktopHub_3.1.4_x64-setup.exe`.
+- **ويندوز (النسخة المحمولة بدون تثبيت):** نزّل وشغّل `DesktopHub_3.1.4_x64-portable.exe` مباشرة.
 - **لينكس:** نزّل ملف `.AppImage` أو `.deb` من صفحة الإصدارات.
 
 </div>
